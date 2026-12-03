@@ -31,7 +31,7 @@ cpuflags=
 	--disable-static --enable-shared --enable-{gpl,version3} \
 	--disable-{stripping,doc,programs} \
 	--disable-{muxers,encoders,devices,filters} \
-	--enable-filter=dynaudnorm,alimiter,bass,equalizer,acompressor,volume,loudnorm,silencedetect,astats,aformat,anull \
+	--enable-filter=dynaudnorm,alimiter,bass,equalizer,acompressor,volume,loudnorm,silencedetect,astats,aformat,anull,aresample \
 	--disable-v4l2-m2m
 
 make -j$cores
