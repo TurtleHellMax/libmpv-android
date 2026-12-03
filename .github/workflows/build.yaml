@@ -1,9 +1,11 @@
 name: Build libmpv-android
 
 on: 
+  workflow_dispatch:
   push:
     branches:
       - main
+      - harbor-filters
   pull_request:
 
 jobs:
